@@ -1,0 +1,6 @@
+{
+  "name": "5Digital — Fixed-Price Engineering & Digital Growth for Europe",
+  "description": "Fixed-price, agile remote engineering, n8n AI workflow automation, SaaS MVP prototypes, and digital growth for startups and SMEs in Ireland, the Netherlands, Estonia, and Europe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
